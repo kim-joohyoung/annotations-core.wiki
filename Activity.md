@@ -1,5 +1,5 @@
 
-# EActivity
+# Activity
 ```kotlin
 @EActivity
 class MainActivity : AppCompatActivity() {
