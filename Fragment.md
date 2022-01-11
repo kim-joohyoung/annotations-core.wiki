@@ -1,5 +1,5 @@
 
-# EFragment
+# Fragment
 ```kotlin
 @EFragment
 class FirstFragment : Fragment() {
