@@ -132,4 +132,4 @@ class MainActivity : AppCompatActivity() {
     }
 ```
 
-[InstallationLink]: https://github.com/kim-joohyoung/annotations-core/wiki#installation
+[InstallationLink]: https://github.com/kim-joohyoung/annotations-core/wiki/Installation
