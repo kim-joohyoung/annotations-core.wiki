@@ -10,14 +10,14 @@ class FirstFragment : Fragment() {
 	...
 	override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        injectArgs()
+        FirstFragmentBuilder.inject(this)
     }
 }
 ```
 
 ```kotlin
-val fragment = FirstFragmentBuilder("aaa", null).build()
-val bundle = FirstFragmentBuilder("aaa", null).bundle()
+val fragment = FirstFragmentBuilder.build("aaa", null)
+val bundle = FirstFragmentBuilder.bundle("aaa", null)
 ```
 
 # Fragment with Companion
@@ -30,10 +30,10 @@ class FirstFragment : Fragment() {
     var arg2 : String? = null
 	...
 	override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        injectArgs()
+            super.onCreate(savedInstanceState)
+            FirstFragmentBuilder.inject(this)
     }
-	...
+    ...
     companion object {
 
     }
