@@ -1,4 +1,5 @@
-[link Installation][Installation]
+[Installation][InstallationLink]
+
 [![](https://jitpack.io/v/kim-joohyoung/annotations-core.svg)](https://jitpack.io/#kim-joohyoung/annotations-core)
 
 # Installation
@@ -130,3 +131,5 @@ class MainActivity : AppCompatActivity() {
         }
     }
 ```
+
+[InstallationLink]: https://github.com/kim-joohyoung/annotations-core/wiki#installation
