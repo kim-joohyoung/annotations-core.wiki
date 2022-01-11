@@ -10,16 +10,16 @@ class MainActivity : AppCompatActivity() {
 	...
 	override fun onCreate(savedInstanceState: Bundle?) {
 		...
-		injectExtra()
+		MainActivityBuilder.inject(this)
 	}
 }
 ```
 
 ```kotlin
 
-val intent = MainActivityBuilder("aaa", null).intent(this)
-val bundle = MainActivityBuilder("aaa", null).bundle()
-
+val intent = MainActivityBuilder.intent(this,"aaa", null)
+val bundle = MainActivityBuilder.bundle("aaa", null)
+MainActivityBuilder.startActivity(this,"aaa", null)
 ```
 
 # Launcher
@@ -38,6 +38,8 @@ class SecondActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        ...
+        SecondActivityLauncher.inject(this)
         ...
         button_close.setOnClickListener {
             result = "Successes"
