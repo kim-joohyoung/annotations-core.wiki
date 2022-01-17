@@ -20,10 +20,10 @@ dependencies {
 ```
 
 # [Activity](https://github.com/kim-joohyoung/annotations-core/wiki/Activity)
-* startActivity : @ActivityBuilder
-* startActivityForResult-style API :@ActivityLauncher
+* startActivity : **@ActivityBuilder**
+* startActivityForResult-style API : **@ActivityLauncher**
 
 # [Fragment](https://github.com/kim-joohyoung/annotations-core/wiki/Fragment)
-* Fragment Builder : @FragmentBuilder
+* Fragment Builder : **@FragmentBuilder**
 
 
