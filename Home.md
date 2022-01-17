@@ -1,7 +1,9 @@
-* [Installation][InstallationLink]
-* [Activity][ActivityLink]
-* [Fragment][FragmentLink]
+# [Installation](https://github.com/kim-joohyoung/annotations-core/wiki/Installation)
 
-[InstallationLink]: https://github.com/kim-joohyoung/annotations-core/wiki/Installation
-[ActivityLink]: https://github.com/kim-joohyoung/annotations-core/wiki/Activity
-[FragmentLink]: https://github.com/kim-joohyoung/annotations-core/wiki/Fragment
+# [Activity](https://github.com/kim-joohyoung/annotations-core/wiki/Activity)
+    * startActivity : @ActivityBuilder
+    * startActivityForResult-style API :@ActivityLauncher
+# [Fragment](https://github.com/kim-joohyoung/annotations-core/wiki/Fragment)
+    * Fragment Builder : @FragmentBuilder
+
+
