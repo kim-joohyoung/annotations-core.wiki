@@ -17,9 +17,7 @@ class FirstFragment : Fragment() {
 ```
 
 ```kotlin
-val fragment = FirstFragmentBuilder.build("aaa", "bbb")
-val fragment = FirstFragmentBuilder.newInstance("aaa", "bbb")
-val bundle = FirstFragmentBuilder.bundle("aaa", null)
+val fragment = FirstFragmentBuilder("aaa", "bbb").build()
 ```
 
 ## @FragmentBuilder with listener
@@ -31,10 +29,11 @@ class SecondFragment : Fragment() {
     @Arg
     var arg1 : String = ""
     @Arg
-    var arg2 : String? = null
+    var arg2 : String = ""
 	...
-	override fun onCreate(savedInstanceState: Bundle?) {
+    override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        ...
         SecondFragmentBuilder.inject(this)
     }
 	...
